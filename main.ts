@@ -4,6 +4,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // ambient state is needed and repeated sandbox runs produce identical bytes.
 const call =
   "SOL should finish tomorrow at $145-$150 as a reclaim of the $140 support zone, with improving BTC liquidity and spot demand lifting risk appetite; invalidate below $138 on a daily close.";
+const outputPath = "/output/entry.txt";
 
 mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", call, "utf8");
+writeFileSync(outputPath, call, "utf8");
